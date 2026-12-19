@@ -1,0 +1,16 @@
+apiVersion: 1
+datasources:
+  - name: Pencil InfluxDB
+    uid: pencil-influxdb
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    isDefault: true
+    editable: true
+    jsonData:
+      version: Flux
+      organization: srh
+      defaultBucket: pencil_production
+      tlsSkipVerify: true
+    secureJsonData:
+      token: srh-pencil-token
